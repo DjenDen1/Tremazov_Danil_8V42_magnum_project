@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/CPP2025/magnum_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DCORRADE_IS_DEBUG_BUILD -isystem C:/msys64/mingw64/include/SDL2 -isystem C:/msys64/mingw64/include/MagnumExternal/OpenGL -g -std=gnu++17 -o CMakeFiles\\magnum_lab.dir\\main.cpp.obj -c C:\\CPP2025\\magnum_project\\main.cpp",
+  "file": "C:/CPP2025/magnum_project/main.cpp",
+  "output": "C:/CPP2025/magnum_project/build/CMakeFiles/magnum_lab.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/CPP2025/magnum_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DCORRADE_IS_DEBUG_BUILD -isystem C:/msys64/mingw64/include/SDL2 -isystem C:/msys64/mingw64/include/MagnumExternal/OpenGL -g -std=gnu++17 -o CMakeFiles\\magnum_lab.dir\\App.cpp.obj -c C:\\CPP2025\\magnum_project\\App.cpp",
+  "file": "C:/CPP2025/magnum_project/App.cpp",
+  "output": "C:/CPP2025/magnum_project/build/CMakeFiles/magnum_lab.dir/App.cpp.obj"
+},
+{
+  "directory": "C:/CPP2025/magnum_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DCORRADE_IS_DEBUG_BUILD -isystem C:/msys64/mingw64/include/SDL2 -isystem C:/msys64/mingw64/include/MagnumExternal/OpenGL -g -std=gnu++17 -o CMakeFiles\\magnum_lab.dir\\Cube.cpp.obj -c C:\\CPP2025\\magnum_project\\Cube.cpp",
+  "file": "C:/CPP2025/magnum_project/Cube.cpp",
+  "output": "C:/CPP2025/magnum_project/build/CMakeFiles/magnum_lab.dir/Cube.cpp.obj"
+}
+]

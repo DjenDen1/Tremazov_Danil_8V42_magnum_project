@@ -1,0 +1,231 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Corrade::Containers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Corrade__Containers-Debug-2c8cea5612f6831907ad.json",
+					"name" : "Corrade::Containers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Corrade::PluginManager::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Corrade__PluginManager-Debug-18c1c55a5d7138ec2c55.json",
+					"name" : "Corrade::PluginManager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Corrade::Utility::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Corrade__Utility-Debug-f7042931fad7989f8d90.json",
+					"name" : "Corrade::Utility",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Corrade::rc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Corrade__rc-Debug-adaa66b348d95051a4e2.json",
+					"name" : "Corrade::rc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Application::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Application-Debug-ee4cb2c02b922848c194.json",
+					"name" : "Magnum::Application",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__GL-Debug-da2a3d7cc7e2980f7403.json",
+					"name" : "Magnum::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Magnum::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Magnum-Debug-73af3d8d40cc94659c80.json",
+					"name" : "Magnum::Magnum",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::MeshTools::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__MeshTools-Debug-67d30241f91274528ce2.json",
+					"name" : "Magnum::MeshTools",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Primitives::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Primitives-Debug-eacb63c2f94f44c19901.json",
+					"name" : "Magnum::Primitives",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Sdl2Application::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Sdl2Application-Debug-a148e51d500aa200bd4a.json",
+					"name" : "Magnum::Sdl2Application",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Shaders::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Shaders-Debug-5ac13c90a8a45541b1e4.json",
+					"name" : "Magnum::Shaders",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Magnum::Trade::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Magnum__Trade-Debug-a24ff4301707a7c21153.json",
+					"name" : "Magnum::Trade",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GL-Debug-73a927477cdd5cdb1391.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GLU-Debug-fd07acc5dabec5985fef.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SDL2::SDL2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SDL2__SDL2-Debug-ac1468db3a88631d8ddf.json",
+					"name" : "SDL2::SDL2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SDL2::SDL2-static::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SDL2__SDL2-static-Debug-ab73f9d696c681278194.json",
+					"name" : "SDL2::SDL2-static",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SDL2::SDL2main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SDL2__SDL2main-Debug-2e5f7c8dbc01c9b70458.json",
+					"name" : "SDL2::SDL2main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SDL2::SDL2test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SDL2__SDL2test-Debug-f06896f43d015a499aeb.json",
+					"name" : "SDL2::SDL2test",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					],
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "magnum_lab",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "magnum_lab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-magnum_lab-Debug-593076a6e6f45de9e0e4.json",
+					"name" : "magnum_lab",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/CPP2025/magnum_project/build",
+		"source" : "C:/CPP2025/magnum_project"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

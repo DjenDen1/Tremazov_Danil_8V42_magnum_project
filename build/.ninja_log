@@ -1,0 +1,17 @@
+# ninja log v7
+2	567	8087748696325226	CMakeFiles/magnum_project.dir/main.cpp.obj	e4d808d6b05a8e0c
+5	586	8087749138424297	CMakeFiles/magnum_project.dir/cube.cpp.obj	9183ae99a86de12e
+5	594	8087753716959633	CMakeFiles/magnum_project.dir/Cube.cpp.obj	3b5e65b1f3ff85d2
+4	445	8087754353909944	CMakeFiles/magnum_lab.dir/main.cpp.obj	9543b408c9b1ce56
+6	549	8087758297361496	CMakeFiles/magnum_lab.dir/Cube.cpp.obj	8d7a9ec3afb1e3eb
+8	612	8087754353951553	CMakeFiles/magnum_lab.dir/App.cpp.obj	f76c8955c3c0b17
+550	687	8087758302861444	magnum_lab.exe	cb66b350e7dcfc0
+7	485	8088225343512693	CMakeFiles/magnum_lab.dir/main.cpp.obj	9543b408c9b1ce56
+9	680	8088225343532742	CMakeFiles/magnum_lab.dir/App.cpp.obj	f76c8955c3c0b17
+680	800	8088225350235185	magnum_lab.exe	cb66b350e7dcfc0
+7	615	8088237008607594	CMakeFiles/magnum_lab.dir/App.cpp.obj	f76c8955c3c0b17
+615	755	8088237014693085	magnum_lab.exe	cb66b350e7dcfc0
+8	575	8088241247775562	CMakeFiles/magnum_lab.dir/App.cpp.obj	f76c8955c3c0b17
+575	685	8088241253446350	magnum_lab.exe	cb66b350e7dcfc0
+7	569	8088241754647220	CMakeFiles/magnum_lab.dir/App.cpp.obj	f76c8955c3c0b17
+569	676	8088241760272906	magnum_lab.exe	cb66b350e7dcfc0
