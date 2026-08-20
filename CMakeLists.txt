@@ -18,6 +18,10 @@ add_executable(magnum_lab
     App.cpp
     Cube.h
     Cube.cpp
+    ColorPalette.h
+    ColorPalette.cpp
+    BrightnessControl.h
+    BrightnessControl.cpp
 )
 
 target_link_libraries(magnum_lab PRIVATE

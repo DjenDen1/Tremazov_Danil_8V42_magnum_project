@@ -6,6 +6,9 @@
 #include <Magnum/Math/Matrix4.h>
 #include <Magnum/Shaders/Phong.h>
 
+#include "ColorPalette.h"
+#include "BrightnessControl.h"
+
 class Cube {
 public:
     Cube();
@@ -19,6 +22,13 @@ public:
     void reset();
     void toggleAutoRotate();
 
+    void nextColor();
+    void previousColor();
+    void setColorIndex(std::size_t index);
+
+    void increaseBrightness();
+    void decreaseBrightness();
+
 private:
     Magnum::GL::Mesh _mesh;
     Magnum::Shaders::Phong _shader;
@@ -27,6 +37,11 @@ private:
     Magnum::Matrix4 _rotation;
     float _scale{1.0f};
     bool _autoRotate{true};
+
+    ColorPalette _palette;
+
+    BrightnessControl _brightness;
+    
 };
 
 #endif // CUBE_H

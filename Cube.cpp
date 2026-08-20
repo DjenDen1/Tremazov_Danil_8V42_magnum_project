@@ -21,10 +21,12 @@ void Cube::draw(const Matrix4& projectionMatrix)
  Matrix4 transformation = _rotation * _baseTransformation * Matrix4::scaling(Vector3{_scale});
     const Vector3 lightPositions[] = {Vector3{-3.0f, 3.0f, 3.0f}};
 
+    const float b = _brightness.value();
+
     _shader
         .setLightPositions(lightPositions)
-        .setDiffuseColor(_color)
-        .setAmbientColor(Color3{0.2f, 0.1f, 0.1f})
+        .setDiffuseColor(_palette.currentColor()*b)
+        .setAmbientColor(Color3{0.2f, 0.1f, 0.1f}*b)
         .setTransformationMatrix(transformation)
         .setNormalMatrix(transformation.normalMatrix())
         .setProjectionMatrix(projectionMatrix)
@@ -47,3 +49,10 @@ void Cube::reset() {
 }
 
 void Cube::toggleAutoRotate() { _autoRotate = !_autoRotate; }
+
+void Cube::nextColor() {_palette.next(); }
+void Cube::previousColor() {_palette.previous();}
+void Cube::setColorIndex(std::size_t index) { _palette.select(index); }
+
+void Cube::increaseBrightness() { _brightness.increase(); }
+void Cube::decreaseBrightness() { _brightness.decrease(); }

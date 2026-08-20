@@ -47,6 +47,9 @@ void App::keyPressEvent(KeyEvent& event) {
         case KeyEvent::Key::Space: _cube.toggleAutoRotate(); break;
         case KeyEvent::Key::R:     _cube.reset(); break;
 
+        case KeyEvent::Key::C:     _cube.nextColor(); break;     
+        case KeyEvent::Key::Z:     _cube.previousColor(); break; 
+
         case KeyEvent::Key::Up:
             _rotationSpeed += 1.0_degf;
             if(_rotationSpeed > 40.0_degf) _rotationSpeed = 40.0_degf;
@@ -56,6 +59,16 @@ void App::keyPressEvent(KeyEvent& event) {
             _rotationSpeed -= 1.0_degf;
             if(_rotationSpeed < 1.0_degf) _rotationSpeed = 1.0_degf;
             break;
+
+        case KeyEvent::Key::One:   _cube.setColorIndex(0); break;
+        case KeyEvent::Key::Two:   _cube.setColorIndex(1); break;
+        case KeyEvent::Key::Three: _cube.setColorIndex(2); break;
+        case KeyEvent::Key::Four:  _cube.setColorIndex(3); break;
+        case KeyEvent::Key::Five:  _cube.setColorIndex(4); break;
+        case KeyEvent::Key::Six:   _cube.setColorIndex(5); break;
+
+        case KeyEvent::Key::PageUp:   _cube.increaseBrightness(); break;
+        case KeyEvent::Key::PageDown: _cube.decreaseBrightness(); break;
 
         default: return;
     }
